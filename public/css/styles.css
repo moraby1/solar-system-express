@@ -1,0 +1,72 @@
+body {
+    background-color: #050505;
+    color: #f0f0f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 3em;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-top: 30px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    padding: 10px 15px;
+    font-size: 1.1em;
+    color: goldenrod;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 8px white;
+    border-bottom: 2px solid goldenrod;
+}
+
+.content-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    margin: 50px auto;
+    padding: 30px;
+    width: 70%;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+img.planet-img {
+    width: 300px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    margin: 20px;
+}
+
+.nasa-img {
+    max-width: 80%;
+    border-radius: 10px;
+}
+
+footer {
+    padding: 40px;
+    font-size: 0.8em;
+    color: #888;
+}
+
+footer img {
+    width: 100px;
+    filter: grayscale(100%);
+    opacity: 0.6;
+}

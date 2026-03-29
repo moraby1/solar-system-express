@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<%- include('partials/head.ejs') %>
+<body>
+    <%- include('partials/nav.ejs') %>
+    <div class="content-card">
+        <h1>NASA Picture of the Day</h1>
+        <h2><%= data.title %></h2>
+        <img class="nasa-img" src="<%= data.url %>" alt="NASA POD">
+        <p style="padding: 20px; line-height: 1.6;"><%= data.explanation %></p>
+    </div>
+    <%- include('partials/footer.ejs') %>
+</body>
+</html>

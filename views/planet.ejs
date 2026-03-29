@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<%- include('partials/head.ejs') %>
+<body>
+    <%- include('partials/nav.ejs') %>
+    <div class="content-card">
+        <h1><%= planetName %></h1>
+        <img class="planet-img" src="<%= planetInfo.image %>">
+        <p><%= planetInfo.description %></p>
+        
+        <div style="text-align: left; display: inline-block; margin-top: 20px;">
+            <ul>
+                <li><strong>Radius:</strong> <%= planetInfo.radius %> km</li>
+                <li><strong>Moons:</strong> <%= planetInfo.moons %></li>
+                <li><strong>Gravity:</strong> <%= planetInfo.gravity %> m/s²</li>
+                <li><strong>Distance from Sun:</strong> <%= planetInfo.distanceFromSun %> AU</li>
+            </ul>
+        </div>
+    </div>
+    <%- include('partials/footer.ejs') %>
+</body>
+</html>
